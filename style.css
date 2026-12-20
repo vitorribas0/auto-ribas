@@ -1,0 +1,299 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f2f6f6;
+  color: #142f35;
+  font:
+    15px system-ui,
+    sans-serif;
+}
+header,
+.total {
+  background: #102c32;
+  color: white;
+}
+nav,
+main {
+  width: min(1140px, 94%);
+  margin: auto;
+}
+nav,
+.heading,
+h2,
+strong,
+p,
+.discount {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+nav {
+  height: 74px;
+}
+strong {
+  font-size: 23px;
+  letter-spacing: -1px;
+  gap: 0;
+  margin-right: auto;
+}
+img {
+  width: 42px;
+  margin-right: 5px;
+}
+span,
+output {
+  color: #68ebbb;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #d3dfe0;
+  background: white;
+  border-radius: 9px;
+  padding: 11px;
+  min-width: 0;
+  min-height: 44px;
+}
+button {
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover {
+  filter: brightness(0.93);
+}
+nav button {
+  background: transparent;
+  border: none;
+}
+#newBtn,
+.save {
+  background: #69e8b9;
+  color: #102c32;
+  padding-inline: 18px;
+  border: none;
+}
+.heading,
+p,
+.discount {
+  justify-content: space-between;
+}
+.heading {
+  margin: 34px 0 25px;
+}
+h1 {
+  margin: 0;
+  font-size: 30px;
+  letter-spacing: -1px;
+}
+time,
+small,
+p {
+  color: #556e74;
+}
+form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 335px;
+  gap: 24px;
+}
+section,
+dialog {
+  background: white;
+  border: 1px solid #dfe8e8;
+  border-radius: 17px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 9px #163c4105;
+}
+h2 {
+  font-size: 18px;
+  margin: 0 0 22px;
+}
+i {
+  background: #dbf8ed;
+  color: #087352;
+  border-radius: 8px;
+  padding: 7px;
+  font: 700 13px system-ui;
+}
+.pair,
+.row {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 18px;
+}
+label {
+  display: grid;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #415a60;
+  min-width: 0;
+}
+input,
+select,
+textarea {
+  font-size: 16px;
+  font-weight: 400;
+  width: 100%;
+  color: #142f35;
+}
+:focus-visible {
+  outline: 2px solid #079875;
+}
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+.row {
+  grid-template-columns: 110px 1fr 75px 130px 40px;
+  gap: 10px;
+  align-items: end;
+  margin-bottom: 15px;
+}
+.row button,
+#close {
+  border: none;
+  font-size: 22px;
+  color: #a24646;
+  padding: 0;
+}
+#add {
+  color: #087352;
+  background: #f2fcf8;
+  border: 1px dashed #83cbb3;
+  width: 100%;
+}
+aside section {
+  position: sticky;
+  top: 15px;
+}
+p {
+  margin: 18px 0;
+}
+b {
+  color: #142f35;
+}
+.discount {
+  font-size: 15px;
+  font-weight: 400;
+}
+.discount input {
+  width: 110px;
+  text-align: right;
+}
+.total {
+  padding: 20px;
+  border-radius: 12px;
+  margin: 22px 0 8px;
+  font-size: 14px;
+}
+output {
+  display: block;
+  font-weight: 700;
+  font-size: clamp(20px, 2vw, 29px);
+  margin-top: 5px;
+  overflow-wrap: anywhere;
+}
+aside button,
+#saved button {
+  width: 100%;
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+}
+small {
+  display: block;
+  text-align: center;
+  margin-top: 16px;
+}
+dialog {
+  width: min(94%, 460px);
+  margin: auto;
+  color: inherit;
+}
+dialog::backdrop {
+  background: #102c3277;
+}
+#close {
+  float: right;
+  width: 44px;
+}
+@media (max-width: 1000px) {
+  form {
+    grid-template-columns: 100%;
+    gap: 0;
+  }
+}
+@media (max-width: 660px) {
+  nav {
+    gap: 2px;
+    height: 65px;
+    font-size: 14px;
+  }
+  strong {
+    font-size: 19px;
+  }
+  img {
+    width: 30px;
+    margin: 0;
+  }
+  #newBtn {
+    padding-inline: 9px;
+  }
+  .heading {
+    margin: 22px 0;
+  }
+  h1 {
+    font-size: 21px;
+  }
+  time {
+    font-size: 12px;
+  }
+  section {
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+  .pair {
+    grid-template-columns: 100%;
+    gap: 12px;
+  }
+  .row {
+    grid-template-columns: 100px 1fr 34px;
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+  }
+  .row label:nth-child(2) {
+    grid-column: 2/4;
+  }
+  output {
+    font-size: 26px;
+  }
+}
+@media print {
+  body {
+    background: white;
+  }
+  form,
+  nav button,
+  dialog {
+    display: none;
+  }
+  header,
+  strong span {
+    color: black;
+  }
+  article {
+    display: block;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.8;
+  }
+}
+@media print {
+  h1 {display:none}
+  .heading::before {content:"Orçamento";font-size:24px;font-weight:bold}
+}

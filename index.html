@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#102c32" />
+  <title>Auto-Ribas • Orçamentos</title>
+  <link rel="manifest" href="app.webmanifest" />
+  <link rel="apple-touch-icon" href="192.png" />
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <nav>
+      <strong><img src="192.png" alt="" />Auto<span>Ribas</span></strong>
+      <button id="historyBtn">Histórico</button
+      ><button id="newBtn">＋ Novo</button>
+    </nav>
+  </header>
+  <main>
+    <div class="heading">
+      <h1>Novo orçamento</h1>
+      <time></time>
+    </div>
+    <form>
+      <div>
+        <section>
+          <h2><i>01</i> Cliente e veículo</h2>
+          <div class="pair">
+            <label
+              >Cliente<input
+                id="client"
+                required
+                placeholder="Nome completo"
+                maxlength="100"
+            /></label>
+            <label
+              >Telefone<input
+                id="phone"
+                type="tel"
+                placeholder="(00) 00000-0000"
+                maxlength="24"
+            /></label>
+            <label
+              >Veículo<input
+                id="car"
+                required
+                placeholder="Marca, modelo e ano"
+                maxlength="100"
+            /></label>
+            <label
+              >Placa<input id="plate" placeholder="ABC1D23" maxlength="8"
+            /></label>
+          </div>
+        </section>
+        <section>
+          <h2><i>02</i> Peças e serviços</h2>
+          <div id="items"></div>
+          <button type="button" id="add">＋ Adicionar item</button>
+        </section>
+        <section>
+          <label
+            >Observações<textarea
+              id="notes"
+              placeholder="Garantia, prazos e condições de pagamento"
+            ></textarea>
+          </label>
+        </section>
+      </div>
+      <aside>
+        <section>
+          <h2>Resumo do orçamento</h2>
+          <p>Peças <b id="parts"></b></p>
+          <p>Serviços <b id="labor"></b></p>
+          <label class="discount"
+            >Desconto (R$)<input
+              id="discount"
+              inputmode="decimal"
+              placeholder="0,00"
+          /></label>
+          <div class="total">Total do orçamento<output></output></div>
+          <button class="save">Salvar orçamento</button>
+          <button type="button" id="printBtn">Imprimir / Salvar PDF</button>
+          <small role="status">Dados salvos apenas neste navegador.</small>
+        </section>
+      </aside>
+    </form>
+    <article hidden></article>
+  </main>
+  <dialog>
+    <button id="close" aria-label="Fechar">×</button>
+    <h2>Histórico local</h2>
+    <div id="saved"></div>
+  </dialog>
+  <template>
+    <div class="row">
+      <label
+        >Tipo<select>
+          <option>Peça</option>
+          <option>Serviço</option>
+        </select></label
+      >
+      <label
+        >Descrição<input
+          placeholder="Ex. Filtro de óleo"
+          required
+          maxlength="150"
+      /></label>
+      <label
+        >Qtd.<input type="number" min="1" max="9999" value="1" required
+      /></label>
+      <label
+        >Unitário (R$)<input inputmode="decimal" placeholder="0,00" required
+      /></label>
+      <button type="button" aria-label="Remover item">×</button>
+    </div>
+  </template>
+  <script src="app.js"></script>
+</html>
